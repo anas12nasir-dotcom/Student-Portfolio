@@ -2,3 +2,4 @@ Name: M. Anas Nasir(BCS-2026F-131)
 Batch:2026F
 Program: BS Computer Science
 University: Sir Syed University
+Interests: Programming and problem-solving
