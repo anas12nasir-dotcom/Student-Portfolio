@@ -1,1 +1,3 @@
-Welcome to the Git and GitHub practical.
+Welcome students to the Git and GitHub practical.
+
+
